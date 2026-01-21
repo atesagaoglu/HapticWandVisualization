@@ -1,0 +1,10 @@
+[0;33m--- idf_monitor on /dev/ttyUSB0 115200 ---[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H ---[0m
+[0;33m0x40080400: _init at ??:?
+[0m
+[0;33m0x40081068: call_start_cpu1 at /home/emrecan/Desktop/esp/esp-idf/components/esp_system/port/cpu_start.c:147
+[0m
+[0;33mWarning: checksum mismatch between flashed and built applications. Checksum of built application is a971b29883ff0df1f2f685654101bab29555d79bfa550e49d391b169c8abc71c[0m
+[1;31mdevice reports readiness to read but returned no data (device disconnected or multiple access on port?)[0m
+[0;33mWaiting for the device to reconnect[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m[0m
+[0m

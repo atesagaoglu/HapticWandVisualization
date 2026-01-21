@@ -1,0 +1,5 @@
+seri şekilde 2.7k ve 1 k yı bağla. 2.7 k nın diğer bacağı gnd kanalında olsun.
+2.7 ve 1 k nın birleştiği yere ayrı ayrı a ve b kanalklarını bağla.
+Bu kanalları da esp nin pinlerine bağla. Pinlerin ne olduğu kodda yazıyor.
+Encoderın ı/ld kanalı açık kalsın.
+1 encoderın değerleri bu şekilde 6 adet kanaldan okunabiliyor.
